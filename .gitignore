@@ -64,10 +64,20 @@ Thumbs.db
 # Large dataset files - exclude imagenette2 directory
 imagenette2/
 
+# CIFAR-10 dataset files
+ML_ciphar10/cifar-10-batches-py/
+ML_ciphar10/backup_20250730_111134/
+
 # Large output files
 output_imagenette/sample_images/
 output_imagenette/images/
+ML_ciphar10/output/images/
+ML_ciphar10/output/sample_images/
+
+# Large PDF files
+*.pdf
 
 # Keep only essential documentation and code
 # Uncomment the line below if you want to exclude all output files
-# output_imagenette/ 
+# output_imagenette/
+# ML_ciphar10/output/ 
